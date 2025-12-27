@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Rafa Bouquet Pontianak | Jasa Buket Wisuda & Hadiah Spesial</title>
+    <meta
+      name="description"
+      content="Pesan buket wisuda, buket uang, dan buket snack terbaik di Pontianak. Desain estetik, harga terjangkau, pengerjaan cepat. Lokasi Pontianak Tenggara."
+    />
+    <meta
+      name="keywords"
+      content="Rafa Bouquet Pontianak, Buket Wisuda Pontianak, Buket Uang Pontianak, Hadiah Ulang Tahun Pontianak, Florist Pontianak Murah"
+    />
+    <meta name="author" content="Rafa Bouquet" />
+    <meta name="robots" content="index, follow" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.rafabouquetpontianak.com/" />
+    <meta
+      property="og:title"
+      content="Rafa Bouquet - Hadiah Terbaik untuk Momen Spesial"
+    />
+    <meta
+      property="og:description"
+      content="Spesialis buket uang, snack, dan bunga di Pontianak. Buka Senin-Sabtu 08.00-17.00."
+    />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1596238622143-69022e37996c?auto=format&fit=crop&w=1200&q=80"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --primary-pink: #ff8ba7;
+        --soft-pink: #ffc6d3;
+        --dark-text: #4a4a4a;
+        --accent-gold: #f4c430;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        color: var(--dark-text);
+        background-color: #fffdfe;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      .navbar-brand {
+        font-family: "Playfair Display", serif;
+      }
+
+      .navbar-brand {
+        font-weight: bold;
+        color: var(--primary-pink) !important;
+        font-size: 1.5rem;
+      }
+
+      .nav-link {
+        color: var(--dark-text) !important;
+        font-weight: 500;
+      }
+
+      .nav-link:hover {
+        color: var(--primary-pink) !important;
+      }
+
+      /* Hero Section - FOTO BACKGROUND DIPERBAIKI */
+      .hero-section {
+        background: linear-gradient(
+            rgba(255, 255, 255, 0.9),
+            rgba(255, 255, 255, 0.7)
+          ),
+          url("https://images.unsplash.com/photo-1596238622143-69022e37996c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80");
+        background-size: cover;
+        background-position: center;
+        padding: 120px 0;
+        border-bottom: 5px solid var(--soft-pink);
+      }
+
+      .btn-rafa {
+        background-color: var(--primary-pink);
+        color: white;
+        border-radius: 50px;
+        padding: 12px 35px;
+        font-weight: 600;
+        transition: 0.3s;
+        border: 2px solid var(--primary-pink);
+      }
+
+      .btn-rafa:hover {
+        background-color: white;
+        color: var(--primary-pink);
+        transform: translateY(-2px);
+      }
+
+      .section-padding {
+        padding: 80px 0;
+      }
+
+      /* Product Card */
+      .product-card {
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(255, 139, 167, 0.15);
+        transition: 0.3s;
+        background: white;
+        overflow: hidden;
+      }
+
+      .product-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 35px rgba(255, 139, 167, 0.25);
+      }
+
+      .product-card img {
+        height: 300px;
+        object-fit: cover;
+      }
+
+      /* Testimonial */
+      .testimonial-box {
+        background: #fff0f3;
+        padding: 30px;
+        border-radius: 20px;
+        position: relative;
+      }
+
+      .quote-icon {
+        font-size: 3rem;
+        color: var(--primary-pink);
+        opacity: 0.3;
+        position: absolute;
+        top: 10px;
+        left: 20px;
+      }
+
+      .stars {
+        color: var(--accent-gold);
+      }
+
+      /* Contact Section */
+      .contact-icon-box {
+        width: 60px;
+        height: 60px;
+        background-color: #fff0f3;
+        color: var(--primary-pink);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 15px;
+        font-size: 1.5rem;
+      }
+
+      footer {
+        background-color: #333;
+        color: white;
+        padding: 50px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <i class="bi bi-flower1"></i> Rafa Bouquet
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-center">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#katalog">Katalog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#testimoni">Review</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#lokasi">Lokasi</a>
+            </li>
+            <li class="nav-item ms-lg-3">
+              <a
+                class="btn btn-rafa btn-sm"
+                href="https://wa.me/6283161025228"
+                target="_blank"
+              >
+                <i class="bi bi-whatsapp"></i> Chat Admin
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section id="home" class="hero-section text-center">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <span class="text-uppercase text-secondary ls-2 fw-bold small"
+              >Gift & Florist Pontianak</span
+            >
+            <h1
+              class="display-4 fw-bold mt-2 mb-4"
+              style="color: var(--primary-pink)"
+            >
+              Ungkapkan Kasih Sayang<br />Lewat Buket Spesial
+            </h1>
+            <p class="lead mb-5 text-secondary">
+              Solusi hadiah wisuda, ulang tahun, dan anniversary dengan desain
+              estetik dan harga bersahabat di Pontianak.
+            </p>
+            <div class="d-flex justify-content-center gap-3">
+              <a href="#katalog" class="btn btn-rafa btn-lg shadow"
+                >Lihat Katalog</a
+              >
+              <a
+                href="https://wa.me/6283161025228"
+                class="btn btn-outline-danger btn-lg rounded-pill px-4"
+                >Konsultasi Desain</a
+              >
+            </div>
+            <div class="mt-4 text-muted">
+              <small
+                ><i class="bi bi-check-circle-fill text-success"></i> Proses
+                Cepat</small
+              >
+               
+              <small
+                ><i class="bi bi-check-circle-fill text-success"></i> Bisa
+                Request Budget</small
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="katalog" class="section-padding">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">Koleksi Terpopuler</h2>
+          <p class="text-muted">Pilih jenis buket sesuai momen spesialmu.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="product-card h-100">
+              <img
+                src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=800&q=80"
+                class="card-img-top"
+                alt="Money Bouquet Pontianak"
+              />
+              <div class="card-body text-center p-4">
+                <h4 class="card-title">Money Bouquet</h4>
+                <p class="card-text text-muted small">
+                  Hadiah paling fleksibel dan mewah. Nominal uang bisa
+                  disesuaikan dengan budget Anda. Rangkaian rapi dan aman.
+                </p>
+                <a
+                  href="https://wa.me/6283161025228?text=Info%20Money%20Bouquet"
+                  class="btn btn-sm btn-outline-danger mt-2"
+                  >Tanya Harga</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="product-card h-100">
+              <img
+                src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=800&q=80"
+                class="card-img-top"
+                alt="Snack Bouquet Pontianak"
+              />
+              <div class="card-body text-center p-4">
+                <h4 class="card-title">Snack Bouquet</h4>
+                <p class="card-text text-muted small">
+                  Pilihan favorit mahasiswa! Berisi jajanan favorit yang
+                  dirangkai cantik. Cocok untuk hadiah sidang atau wisuda.
+                </p>
+                <a
+                  href="https://wa.me/6283161025228?text=Info%20Snack%20Bouquet"
+                  class="btn btn-sm btn-outline-danger mt-2"
+                  >Tanya Harga</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="product-card h-100">
+              <img
+                src="https://images.unsplash.com/photo-1597318181409-cf64d0b5d8a2?auto=format&fit=crop&w=800&q=80"
+                class="card-img-top"
+                alt="Artificial Flower Bouquet"
+              />
+              <div class="card-body text-center p-4">
+                <h4 class="card-title">Artificial Flower</h4>
+                <p class="card-text text-muted small">
+                  Bunga artificial premium yang awet selamanya. Tersedia
+                  berbagai pilihan warna soft dan bold yang elegan.
+                </p>
+                <a
+                  href="https://wa.me/6283161025228?text=Info%20Flower%20Bouquet"
+                  class="btn btn-sm btn-outline-danger mt-2"
+                  >Tanya Harga</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="testimoni"
+      class="section-padding"
+      style="background-color: #fffdfe"
+    >
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-4 mb-4 mb-lg-0">
+            <h2 class="fw-bold mb-3">Apa Kata Mereka?</h2>
+            <p class="text-muted">
+              Kepuasan pelanggan adalah prioritas kami. Dengan rating
+              <strong>4.7/5.0</strong> di Google Maps, kami berkomitmen
+              memberikan hasil terbaik.
+            </p>
+            <a href="https://wa.me/6283161025228" class="btn btn-rafa shadow-sm"
+              >Jadilah Pelanggan Berikutnya</a
+            >
+          </div>
+          <div class="col-lg-8">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="testimonial-box h-100">
+                  <i class="bi bi-quote quote-icon"></i>
+                  <div class="stars mb-3">
+                    <i class="bi bi-star-fill"></i
+                    ><i class="bi bi-star-fill"></i
+                    ><i class="bi bi-star-fill"></i
+                    ><i class="bi bi-star-fill"></i
+                    ><i class="bi bi-star-fill"></i>
+                  </div>
+                  <p class="fst-italic">
+                    "Pengerjaannya rapi banget, request warna kertasnya sesuai
+                    keinginan. Adminnya juga ramah pas konsultasi. Makasih Rafa
+                    Bouquet!"
+                  </p>
+                  <h6 class="fw-bold mt-3">- Pelanggan Happy (via Google)</h6>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="testimonial-box h-100">
+                  <i class="bi bi-quote quote-icon"></i>
+                  <div class="stars mb-3">
+                    <i class="bi bi-star-fill"></i
+                    ><i class="bi bi-star-fill"></i
+                    ><i class="bi bi-star-fill"></i
+                    ><i class="bi bi-star-fill"></i
+                    ><i class="bi bi-star-half"></i>
+                  </div>
+                  <p class="fst-italic">
+                    "Recommended banget buat yang cari hadiah dadakan di
+                    Pontianak. Hasilnya cantik dan harganya sangat terjangkau
+                    buat mahasiswa."
+                  </p>
+                  <h6 class="fw-bold mt-3">- Reviewer Lokal</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lokasi" class="section-padding">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-5 mb-4">
+            <h2 class="fw-bold mb-4">Hubungi Kami</h2>
+            <div class="d-flex align-items-center mb-4">
+              <div class="contact-icon-box">
+                <i class="bi bi-geo-alt-fill"></i>
+              </div>
+              <div>
+                <h6 class="fw-bold mb-1">Alamat Studio</h6>
+                <p class="mb-0 text-muted">
+                  Gg. Alqadar No.Dalam, Bangka Belitung Laut, Pontianak
+                  Tenggara.
+                </p>
+              </div>
+            </div>
+            <div class="d-flex align-items-center mb-4">
+              <div class="contact-icon-box">
+                <i class="bi bi-whatsapp"></i>
+              </div>
+              <div>
+                <h6 class="fw-bold mb-1">WhatsApp Order</h6>
+                <p class="mb-0 text-muted">
+                  <a
+                    href="https://wa.me/6283161025228"
+                    class="text-decoration-none text-dark"
+                    >+62 831-6102-5228</a
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="d-flex align-items-center">
+              <div class="contact-icon-box">
+                <i class="bi bi-clock"></i>
+              </div>
+              <div>
+                <h6 class="fw-bold mb-1">Jam Operasional</h6>
+                <p class="mb-0 text-muted">Senin - Sabtu: 08.00 – 17.00 WIB</p>
+                <small class="text-danger">Minggu: Tutup</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div
+              class="ratio ratio-16x9 shadow rounded-4 overflow-hidden border"
+            >
+              <iframe
+                src="https://maps.google.com/maps?q=Rafa+Bouquet+Pontianak&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+              >
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container text-center">
+        <h3
+          class="font-serif mb-3 text-white"
+          style="font-family: 'Playfair Display', serif"
+        >
+          Rafa Bouquet
+        </h3>
+        <p class="mb-4 text-white-50">Menemani momen spesialmu di Pontianak.</p>
+        <div class="mb-4">
+          <a href="#" class="text-white mx-2 fs-5"
+            ><i class="bi bi-instagram"></i
+          ></a>
+          <a href="#" class="text-white mx-2 fs-5"
+            ><i class="bi bi-facebook"></i
+          ></a>
+          <a href="https://wa.me/6283161025228" class="text-white mx-2 fs-5"
+            ><i class="bi bi-whatsapp"></i
+          ></a>
+        </div>
+        <hr class="border-secondary opacity-25 w-50 mx-auto" />
+        <small class="text-white-50"
+          >© 2025 Rafa Bouquet Pontianak. All Rights Reserved.</small
+        >
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
